@@ -18,6 +18,10 @@ This wiki guide is aimed for developers, if you can't find what you are looking 
 | Price Oracle        | [0x1a70f01ad9f5d2906Bc53CF39b995C8ae72426E2](https://kovan.etherscan.io/address/0x1a70f01ad9f5d2906Bc53CF39b995C8ae72426E2) | [JSON](./ABI/PriceOracle.json) |
 | Money Market        | [0xafD8C7b17aF9557B2E42CAB9ee82703a6e1086c3](https://kovan.etherscan.io/address/0xafD8C7b17aF9557B2E42CAB9ee82703a6e1086c3#contracts) | [JSON](./ABI/MoneyMarket.json) |
 
+| Dependent Contracts           | Address                                      |
+| ------------------- | -------------------------------------------- | 
+| Compound DAI                | ['0xbF7A7169562078c96f0eC1A8aFD6aE50f12e5A99'](https://kovan.etherscan.io/address/0xbF7A7169562078c96f0eC1A8aFD6aE50f12e5A99) | 
+
 ## Gas Estimates
 While gas costs of the protocol function calls may fluctuate based on network usage and cost of external calls could be arbitrary, we provide the ballpark estimates per below as guideline.
 
