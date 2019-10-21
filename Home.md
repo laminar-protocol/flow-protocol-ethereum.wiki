@@ -1,5 +1,5 @@
 # Introduction
-Please [email us](hello@laminar.one) or DM us on Twitter @LaminarProtocol, we look forward to helping you build on top of the Laminar Flow protocols. We appreciate all your questions to help us improve.
+This wiki guide is aimed for developers, if you can't find what you are looking for here, please [email us](hello@laminar.one) or DM us on Twitter @LaminarProtocol, we look forward to helping you build on top of the Laminar Flow protocols. We appreciate all your questions to help us improve.
 
 # Deployed Networks
 | Contracts           | Address                                      |        ABI      |      
@@ -22,6 +22,7 @@ Please [email us](hello@laminar.one) or DM us on Twitter @LaminarProtocol, we lo
 While gas costs of the protocol function calls may fluctuate based on network usage and cost of external calls could be arbitrary, we provide the ballpark estimates per below as guideline.
 
 [TODO]
+
 | Function                 | Estimate                                     |      
 | ------------------------ | -------------------------------------------- | 
 | Mint fToken              |                                              | 
@@ -31,3 +32,4 @@ While gas costs of the protocol function calls may fluctuate based on network us
 | Withdraw fToken          |                                              | 
 | Open margin position     |                                              | 
 | Close margin position    |                                              | 
+
