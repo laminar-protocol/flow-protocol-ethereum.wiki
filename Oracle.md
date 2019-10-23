@@ -38,10 +38,10 @@ function setOracleDeltaSnapshotLimit(uint limit) public onlyOwner
 function setOracleDeltaSnapshotTime(uint time) public onlyOwner
 ```
 
-## Set Price
+## Feed Price
 
 ```
-function setPrice(address addr, uint price) public onlyPriceFeeder
+function feedPrice(address key, uint price) external onlyPriceFeeder 
 ```
 
 ## Add Price Feeder
