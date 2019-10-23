@@ -28,12 +28,12 @@ Still, any compromised oracle is able to influence the price but to a very limit
 function setOracleDeltaLastLimit(uint limit) public onlyOwner
 ```
 
-### Set Oracle Delta Snapshot Limit
+## Set Oracle Delta Snapshot Limit
 ```
 function setOracleDeltaSnapshotLimit(uint limit) public onlyOwner
 ```
 
-### Set Oracle Delta Snapshot Time
+## Set Oracle Delta Snapshot Time
 ```
 function setOracleDeltaSnapshotTime(uint time) public onlyOwner
 ```
