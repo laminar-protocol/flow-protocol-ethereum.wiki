@@ -6,23 +6,24 @@ This wiki guide is aimed for developers, if you can't find what you are looking 
 ## Kovan
 | Contracts           | Address                                      |        ABI      |      
 | ------------------- | -------------------------------------------- | --------------- |
-| fEUR (Flow Token)                | [0x5fB10d2f032b0cB17419C991A16926315A7A73b0](https://kovan.etherscan.io/address/0x5fB10d2f032b0cB17419C991A16926315A7A73b0) | [JSON](./ABI/fEUR.json) |
-| fJPY (Flow Token)               | [0xC805Ce23c0F975996d9051807d70F2cdF328292c](https://kovan.etherscan.io/address/0xC805Ce23c0F975996d9051807d70F2cdF328292c) | [JSON](./ABI/fJPY.json) |
-| iUSD (iToken)       | [0x4b4BdbA0798fAAb0F96b93c629409A7D7fF878CB](https://kovan.etherscan.io/address/0x4b4BdbA0798fAAb0F96b93c629409A7D7fF878CB) |  |
-| l10USDEUR as Long 10x EURUSD (MarginTradingPair)       | [0x4Abac0Bef580abECB1ba1aB4cb1045F6e04cfFa9](https://kovan.etherscan.io/address/0x4Abac0Bef580abECB1ba1aB4cb1045F6e04cfFa9) | [JSON](./ABI/l10EURUSD.json) |
-| s10USDEUR as Short 10x EURUSD (MarginTradingPair)       | [0xf035F37264A74ea86ff26e9899DBD1309E67B924](https://kovan.etherscan.io/address/0xf035F37264A74ea86ff26e9899DBD1309E67B924) | [JSON](./ABI/s10EURUSD.json) | 
-| l20USDJPY as Long 20x JPYUSD  (MarginTradingPair)       | [0x6ac04c128B004682FB88d7C4b28F638e58aF87fA](https://kovan.etherscan.io/address/0x6ac04c128B004682FB88d7C4b28F638e58aF87fA) |  |
-| s20USDJPY as Short 20x JPYUSD  (MarginTradingPair)       | [0xcDaBAc97545773958C54A939D30993df12078905](https://kovan.etherscan.io/address/0xcDaBAc97545773958C54A939D30993df12078905) |  |
-| Flow Synthetic Asset Protocol | [0x50A037f6D57a9F26b23ba57f6bAEb11a9B71353d](https://kovan.etherscan.io/address/0x50A037f6D57a9F26b23ba57f6bAEb11a9B71353d) | [JSON](./ABI/FlowSyntheticAssetProtocol.json) |
-| Flow Margin Protocol        | [0x188D9bdC82E94A7091Fb1295e5DCa7c775C7a9C3](https://kovan.etherscan.io/address/0x188D9bdC82E94A7091Fb1295e5DCa7c775C7a9C3) | [JSON](./ABI/FlowMarginProtocol.json) |
-| Liquidity Pool  1    | [0x4800e3739Ed72b0699037A56Ca33B678518eD62B](https://kovan.etherscan.io/address/0x4800e3739Ed72b0699037A56Ca33B678518eD62B) | [JSON](./ABI/LiquidityProvider1.json) |
-| Liquidity Pool  2    | [0x897DceFCfED7df4ce1917B7AE9C8c108c03cCDb8](https://kovan.etherscan.io/address/0x897DceFCfED7df4ce1917B7AE9C8c108c03cCDb8) | [JSON](./ABI/LiquidityProvider2.json) |
-| Price Oracle        | [0x1a70f01ad9f5d2906Bc53CF39b995C8ae72426E2](https://kovan.etherscan.io/address/0x1a70f01ad9f5d2906Bc53CF39b995C8ae72426E2) | [JSON](./ABI/PriceOracle.json) |
-| Money Market        | [0xafD8C7b17aF9557B2E42CAB9ee82703a6e1086c3](https://kovan.etherscan.io/address/0xafD8C7b17aF9557B2E42CAB9ee82703a6e1086c3) | [JSON](./ABI/MoneyMarket.json) |
+| fEUR (Flow Token)                | [0xcD5012926b3E8e4edD60F5dD12Ad015A5972FDD7](https://kovan.etherscan.io/address/0xcD5012926b3E8e4edD60F5dD12Ad015A5972FDD7) | [JSON](./ABI/fEUR.json) |
+| fJPY (Flow Token)               | [0x128E9bC574Ff9502Ae6833c3620EA361fDcB8a95](https://kovan.etherscan.io/address/0x128E9bC574Ff9502Ae6833c3620EA361fDcB8a95) | [JSON](./ABI/fJPY.json) |
+| iUSD (iToken)       | [0x8F5a2f6503Ad3d2cb0Fde71eb108F28459Bd1f75](https://kovan.etherscan.io/address/0x8F5a2f6503Ad3d2cb0Fde71eb108F28459Bd1f75) |  |
+| l10USDEUR as Long 10x EURUSD (MarginTradingPair)       | [0x62410873542F7b074D05A79Bc6f48eBbE955ce33](https://kovan.etherscan.io/address/0x62410873542F7b074D05A79Bc6f48eBbE955ce33) | [JSON](./ABI/l10EURUSD.json) |
+| s10USDEUR as Short 10x EURUSD (MarginTradingPair)       | [0xf8A5Fdfd2A7560d1Fd23454E1AE4e5817E6bb2C4](https://kovan.etherscan.io/address/0xf8A5Fdfd2A7560d1Fd23454E1AE4e5817E6bb2C4) | [JSON](./ABI/s10EURUSD.json) | 
+| l20USDJPY as Long 20x JPYUSD  (MarginTradingPair)       | [0xbe19e7C9C71d0e90A95aDcD0C5E9a2F3daCf3AB7](https://kovan.etherscan.io/address/0xbe19e7C9C71d0e90A95aDcD0C5E9a2F3daCf3AB7) |  |
+| s20USDJPY as Short 20x JPYUSD  (MarginTradingPair)       | [0xc7BF9576602C2e98fd1CFDA5DeD318F3e093D810](https://kovan.etherscan.io/address/0xc7BF9576602C2e98fd1CFDA5DeD318F3e093D810) |  |
+| Flow Synthetic Asset Protocol | [0x554dC363995aa04b8638c24a39eBc74Eb6E09910](https://kovan.etherscan.io/address/0x554dC363995aa04b8638c24a39eBc74Eb6E09910) | [JSON](./ABI/FlowSyntheticAssetProtocol.json) |
+| Flow Margin Protocol        | [0x63bED564c2525F33e08654b3f00eCF9aAE88d15F](https://kovan.etherscan.io/address/0x63bED564c2525F33e08654b3f00eCF9aAE88d15F) | [JSON](./ABI/FlowMarginProtocol.json) |
+| Liquidity Pool  1    | [0xef7ea86409f87805C603f1498A1d71822b0481B1](https://kovan.etherscan.io/address/0xef7ea86409f87805C603f1498A1d71822b0481B1) | [JSON](./ABI/LiquidityProvider1.json) |
+| Liquidity Pool  2    | [0xA340716883253b2B5Fb36535928a9daE5F4E9BA4](https://kovan.etherscan.io/address/0xA340716883253b2B5Fb36535928a9daE5F4E9BA4) | [JSON](./ABI/LiquidityProvider2.json) |
+| Price Oracle        | [0x7C2ACddD1D39717347A8EeFf531c0cC155ABd548](https://kovan.etherscan.io/address/0x7C2ACddD1D39717347A8EeFf531c0cC155ABd548) | [JSON](./ABI/PriceOracle.json) |
+| Money Market        | [0x468B0a84440AfAAc7810C62E8e6B9Bba83404498](https://kovan.etherscan.io/address/0x468B0a84440AfAAc7810C62E8e6B9Bba83404498) | [JSON](./ABI/MoneyMarket.json) |
 
 | Dependent Contracts           | Address                                      |
 | ------------------- | -------------------------------------------- | 
-| Compound DAI                | [0xbF7A7169562078c96f0eC1A8aFD6aE50f12e5A99](https://kovan.etherscan.io/address/0xbF7A7169562078c96f0eC1A8aFD6aE50f12e5A99) | 
+| DAI                 | [0xbF7A7169562078c96f0eC1A8aFD6aE50f12e5A99](https://kovan.etherscan.io/address/0xbF7A7169562078c96f0eC1A8aFD6aE50f12e5A99) | 
+| cDAI                | [0x0a1e4d0b5c71b955c0a5993023fc48ba6e380496](https://kovan.etherscan.io/address/0x0a1e4d0b5c71b955c0a5993023fc48ba6e380496) |
 
 ## Gas Estimates
 While gas costs of the protocol function calls may fluctuate based on network usage and cost of external calls could be arbitrary, we provide the ballpark estimates per below as guideline.
