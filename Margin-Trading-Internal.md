@@ -1,4 +1,6 @@
-# The Margin Trading Protocol uses a lot of internal helper functions. Understanding those will be beneficial in understanding the protocol itself.
+# Margin Trading Protocol: Internal Functions
+
+The Margin Trading Protocol uses a lot of internal helper functions. Understanding those will be beneficial in understanding the protocol itself.
 
 ## Helper computation functions
 
