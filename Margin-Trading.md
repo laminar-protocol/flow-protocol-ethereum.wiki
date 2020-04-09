@@ -1,42 +1,58 @@
 # Introduction
 Margin trading pairs with leverage are implemented as smart contract, which will be made ERC-20 compliant with re-balance to achieve tokenized margin positions in future release. The Flow Margin Protocol is the control protocol for opening and closing margin positions. There can be multiple liquidity pool available for each fToken supporting corresponding margin trading pairs, and users can choose to trade with whichever liquidity pool at their own discretion. Liquidity pool can choose to opt in or out trading certain leverages.
 
+All calculations in the protocol are based on USD. In the background every deposited USD token will be transferred into iTokens. iTokens gain interest over time. The balances mapping reflect
+
 # Flow Margin Protocol
 
 ## Open Position
-The openPosition function opens a position for a given trading pair e.g. long EURUSD with 10x leverage, transfers user's amount into collateral, and transfers an equivalent amount from chosen liquidity pool as the additional collateral. The exchange rate is the ask price from the given pool. A liquidation fee is set aside by both parties as reward to liquidators in a situation of margin call. All collaterals are converted to iToken to be managed under the money market to earn interest. 
+The openPosition function opens a position for a given trading pair e.g. long EURUSD with 10x leverage, transfers user's amount into collateral. The exchange rate is the ask price from the given pool. All collaterals are converted to iToken to be managed under the money market to earn interest.
 
-```
-function openPosition(MarginTradingPair pair, LiquidityPoolInterface pool, uint baseTokenAmount) returns (uint)
-```
-- `pair`: the account for a margin trading pair, e.g. l10EURUSD as long 10x EURUSD
-- `pool`: the account for a liquidity pool
-- `baseTokenAmount`: liquidation fee + amount to open position
-- `return`: position id, which is used to query and close the position
+Full details can be seen at [FlowMarginProtocol.openPosition](https://github.com/laminar-protocol/flow-protocol-ethereum/blob/master/generated-docs/docs/impls/FlowMarginProtocol.md#function-openpositioncontract-liquiditypoolinterface-_pool-contract-flowtoken-_base-contract-flowtoken-_quote-int256-_leverage-uint256-_leveragedheld-uint256-_price).
 
 ## Close Position
 The closePosition function closes a given position. The owner of the position can close it at any point in time. The amount exchanged back would return to the owner, and the additional collaterals would return to the pool. The exchange rate is the bid price from the given pool.
 
-If a position is liquidated, that is when one party (either the trader or the liquidity pool) has lost the full of its collateralized margin, then *anyone* can come in and close the position with a reward - the `Liquidation Fee`. 
+Full details can be seen at [FlowMarginProtocol.closePosition](https://github.com/laminar-protocol/flow-protocol-ethereum/blob/master/generated-docs/docs/impls/FlowMarginProtocol.md#function-closepositionuint256-_positionid-uint256-_price).
 
-If a position is `unsafe` but not yet liquidated, that is when the liquidity pool lost more than the `Safe Margin`, then it can voluntarily close the position to stop loss. 
+## deposit
+The deposit function can be used by traders to deposit new funds for a given margin liquidity pool. The amount provided represents the USD value.
 
-```
-function closePosition(MarginTradingPair pair, uint positionId)
-```
-- `pair`: the account for a margin trading pair, e.g. s20JPYUSD as short 20x JPYUSD
-- `positionId`: the positionId returned when opening a position, as a unique identifier of a position for a given pair
+Full details can be seen at [FlowMarginProtocol.deposit](https://github.com/laminar-protocol/flow-protocol-ethereum/blob/master/generated-docs/docs/impls/FlowMarginProtocol.md#function-depositcontract-liquiditypoolinterface-_pool-uint256-_basetokenamount).
 
-# Margin Trading Pair
+## withdraw
+The withdraw function can be used by traders to withdraw funds from a given margin liquidity pool. The amount provided represents the USD value.
 
-## Safe Margin Percentage
-The safeMarginPercent defines the maximum margin can be lost by liquidity pool before it can voluntarily close the position to stop lost. For example, if the safeMarginPercent is 80 as 80%, when the liquidity pool has lost more than 80% of its original margin, then it can choose to close the position. 
-```
-Percentage.Percent public safeMarginPercent
-```
+Full details can be seen at [FlowMarginProtocol.withdraw](https://github.com/laminar-protocol/flow-protocol-ethereum/blob/master/generated-docs/docs/impls/FlowMarginProtocol.md#function-closepositionuint256-_positionid-uint256-_price).
 
-## Liquidation Fee
-The liquidationFee is the amount collected when a position is opened from both the user and the pool. For example, if liquidationFee is 5 as 5 DAI, then 5 DAI is collected from the user, and 5 DAI is collected from the pool, which will later be used as liquidation reward if needed. 
-```
-uint public liquidationFee
-```
+## Get Free Margin
+The function returns the free margin of a trader in a given margin liquidity pool. The free margin is calculated as `freeMargin = equityOfTrader - marginHeld` and represents the amount the trader can use to open new positions or to withdraw.
+
+Full details can be seen at [FlowMarginProtocol.getFreeMargin](https://github.com/laminar-protocol/flow-protocol-ethereum/blob/master/generated-docs/docs/impls/FlowMarginProtocol.md#function-getfreemargincontract-liquiditypoolinterface-_pool-address-_trader--uint256).
+
+## Get Margin Held
+The function returns the margin held of a trader in a given margin liquidity pool. The margin held represents the sum of all margin held of a given trader.
+
+Full details can be seen at [FlowMarginProtocol.getMarginHeld](https://github.com/laminar-protocol/flow-protocol-ethereum/blob/master/generated-docs/docs/impls/FlowMarginProtocol.md#function-getmarginheldcontract-liquiditypoolinterface-_pool-address-_trader--uint256).
+
+## Public state variables
+### balances
+`(pool,trader) => int256`: Represents the trader balance in iToken. The balance does not include the unrealized PL.
+
+### traderHasPaidFees
+`(pool,trader) => bool`: Represents if a trader has paid the fees for potential margin calls and liquidations.
+
+### traderIsMarginCalled
+`(pool,trader) => bool`: Represents if a trader has been margin called.
+
+### poolIsMarginCalled
+`pool => bool`: Represents if a pool has been margin called.
+
+### poolHasPaidFees
+`pool => bool`: Represents if a pool has paid the fees for potential margin calls and liquidations.
+
+### isVerifiedPool
+`pool => bool`: Represents if a pool is verified by the owner.
+
+### tradingPairWhitelist
+`(baseToken,quoteToken) => bool`: Represents if a trading pair has been whitelisted.
