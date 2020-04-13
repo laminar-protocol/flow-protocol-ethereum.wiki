@@ -8,6 +8,8 @@ All calculations in the protocol are based on USD. In the background every depos
 ## Open Position
 The openPosition function opens a position for a given trading pair e.g. long EURUSD with 10x leverage, transfers user's amount into collateral. The exchange rate is the ask price from the given pool. All collaterals are converted to iToken to be managed under the money market to earn interest.
 
+Trader must approve `TRADER_MARGIN_CALL_FEE + TRADER_LIQUIDATION_FEE` to be paid as fees for the first opening of a position.
+
 Full details can be seen at [FlowMarginProtocol.openPosition](https://github.com/laminar-protocol/flow-protocol-ethereum/blob/master/generated-docs/docs/impls/FlowMarginProtocol.md#function-openpositioncontract-liquiditypoolinterface-_pool-contract-flowtoken-_base-contract-flowtoken-_quote-int256-_leverage-uint256-_leveragedheld-uint256-_price).
 
 ## Close Position
