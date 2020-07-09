@@ -76,4 +76,4 @@ Full details can be seen at [MarginFlowProtocol.getAccumulatedSwapRateOfPosition
 - There is a maximum amount of trading pairs that can be allowed due to the gas costs.
 - Margin liquidity pool implementation must be either [white-listed](https://soliditydeveloper.com/extcodehash) or manually verified.
 - Estimations in safety level checks: Due to gas limitations, the checks for sufficient liquidity of traders and pools use estimates which don't include the swap rates. Margin call and liquidation thresholds should be chosen accordingly.
-- The estimated equity of a trader on closing a position is not including the swap rates. In edge cases this can result in the `maxRealizable` being slightly too high and thus the transfer to the pool is slightly too high). Should be avoided by liquidating traders in time.
+- The estimated equity of a trader on closing a position is not including the swap rates. In edge cases this can result in the `maxRealizable` being slightly too high and thus the transfer to the pool is slightly too high. This case should be avoided by liquidating traders in time.
