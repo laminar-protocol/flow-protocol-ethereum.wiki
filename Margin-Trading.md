@@ -6,6 +6,12 @@ All calculations in the protocol are based internally on USD, but externally in 
 
 # Flow Margin Protocol
 
+## Architecture
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/659390/87372103-3d01d600-c5e3-11ea-8fba-2cb3e26ea645.png" alt="Architecture Margin Trading" />
+</p>
+
 ## External Functions
 
 ### Open position
