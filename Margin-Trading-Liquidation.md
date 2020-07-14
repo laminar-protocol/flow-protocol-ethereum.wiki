@@ -10,7 +10,7 @@ Full details can be seen at [MarginFlowProtocolLiquidation.closePositionForLiqui
 
 ## closePositionForLiquidatedPool
 
-Close a position for a liquidated pool. It uses the market prices at the time of liquidation.
+Close a position for a liquidated pool. It uses the market prices at the time of liquidation. A trader should close his profit positions first to get the maximum money (in case there are funds leftover).
 
 Full details can be seen at [MarginFlowProtocolLiquidation.closePositionForLiquidatedPool](https://github.com/laminar-protocol/flow-protocol-ethereum/blob/master/generated-docs/docs/impls/margin/MarginFlowProtocolLiquidated.md#function-closepositionforliquidatedpooluint256-_positionid-uint256-_estimatedpoolindex-uint256-_estimatedtraderindex).
 
