@@ -12,6 +12,10 @@ All calculations in the protocol are based internally on USD, but externally in 
   <img src="https://user-images.githubusercontent.com/659390/87372103-3d01d600-c5e3-11ea-8fba-2cb3e26ea645.png" alt="Architecture Margin Trading" />
 </p>
 
+## Deployment
+
+The deployment can be configured in the respective config files at https://github.com/laminar-protocol/flow-protocol-ethereum/tree/master/migrations/config.
+
 ## External Functions
 
 ### Open position
